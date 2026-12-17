@@ -3,3 +3,4 @@ AGENTS.md
 *.exe
 *.log
 build.txt
+*.svg
