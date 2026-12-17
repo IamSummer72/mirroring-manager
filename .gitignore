@@ -1,0 +1,5 @@
+.claude/
+AGENTS.md
+*.exe
+*.log
+build.txt
